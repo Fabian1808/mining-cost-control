@@ -1,0 +1,20 @@
+[project]
+name = "mining-cost-control"
+version = "1.0.0"
+description = "Sistema de control de costos, presupuestos y forecast para una unidad minera subterránea (datos sintéticos)"
+requires-python = ">=3.11"
+authors = [{ name = "Analista de Costos y Presupuestos – UM-ANDINA" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+exclude = ["data", ".venv", "notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]

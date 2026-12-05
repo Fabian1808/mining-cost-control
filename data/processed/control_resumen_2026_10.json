@@ -1,0 +1,63 @@
+{
+  "anio": 2026,
+  "mes_corte": 10,
+  "kpis": {
+    "costo_unitario_total_usd_t": 148.7212,
+    "costo_unitario_oz_au_eq": 1023.4226,
+    "cash_cost_usd_oz": 750.1957,
+    "costo_unitario_m_avance": 40257.105,
+    "costo_unitario_m3_relleno": 470.7146,
+    "costo_unitario_m_perforado": 4724.846
+  },
+  "filas_reporte": 344,
+  "puente_cierra": true,
+  "total_anomalias": 109,
+  "top_desviaciones": [
+    {
+      "centro_costo": "Planta – Chancado",
+      "elemento": "Equipos de planta – CAPEX",
+      "desviacion": 36303.20000000001
+    },
+    {
+      "centro_costo": "Mina – Producción N-550",
+      "elemento": "Instrumentación – CAPEX",
+      "desviacion": 23044.119999999995
+    },
+    {
+      "centro_costo": "Mina – Producción N-600",
+      "elemento": "Shotcrete",
+      "desviacion": 19257.97
+    }
+  ],
+  "drivers_top": [
+    {
+      "driver": "t_tratadas",
+      "correlacion": 0.9894,
+      "elasticidad": 0.7209
+    },
+    {
+      "driver": "explosivo_kg",
+      "correlacion": 0.9836,
+      "elasticidad": 0.7319
+    },
+    {
+      "driver": "shotcrete_kg",
+      "correlacion": 0.9828,
+      "elasticidad": 0.6965
+    }
+  ],
+  "productividad": {
+    "anio": 2026.0,
+    "mes_corte": 10.0,
+    "t_por_hh_prom": 1.6184,
+    "m_por_hh_prom": 0.0061,
+    "t_por_hora_equipo_prom": 1.7187,
+    "kg_explosivo_t_prom": 0.7596,
+    "kwh_t_prom": 15.6307,
+    "l_diesel_t_prom": 4.614,
+    "kg_shotcrete_m_prom": 271.1648,
+    "disponibilidad_prom": 0.8828,
+    "utilizacion_prom": 0.7851,
+    "costo_por_t_prom": 148.2592
+  }
+}

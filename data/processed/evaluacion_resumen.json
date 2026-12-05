@@ -1,0 +1,72 @@
+{
+  "tasa_descuento": 0.12,
+  "iteraciones_montecarlo": 5000,
+  "capex_disponible": 15000000.0,
+  "t_anual_plan": 761867.0,
+  "proyectos_evaluados": 5,
+  "proyectos_seleccionados": [
+    "Renegociación y optimización del contrato de transporte",
+    "Cambio de flota de acarreo a equipos de mayor capacidad",
+    "Optimización energética (variadores en compresores y bombas)"
+  ],
+  "capex_seleccionado": 6374999.96,
+  "van_seleccionado": 4175348.54,
+  "mejor_proyecto": "Cambio de flota de acarreo a equipos de mayor capacidad",
+  "resumen": [
+    {
+      "proyecto": "Renegociación y optimización del contrato de transporte",
+      "capex_total_usd": 153000.0,
+      "ahorro_anual_usd": 540000.0,
+      "van_usd": 1025232.95,
+      "tir_pct": 335.08,
+      "payback_anios": 1.3,
+      "indice_rentabilidad": 8.195,
+      "seleccionado": true,
+      "mc_prob_van_positivo": 1.0
+    },
+    {
+      "proyecto": "Cambio de flota de acarreo a equipos de mayor capacidad",
+      "capex_total_usd": 4284000.0,
+      "ahorro_anual_usd": 1449999.96,
+      "van_usd": 2435482.4,
+      "tir_pct": 27.67,
+      "payback_anios": 4.11,
+      "indice_rentabilidad": 1.61,
+      "seleccionado": true,
+      "mc_prob_van_positivo": 0.9652
+    },
+    {
+      "proyecto": "Optimización energética (variadores en compresores y bombas)",
+      "capex_total_usd": 1937999.96,
+      "ahorro_anual_usd": 620000.04,
+      "van_usd": 714633.19,
+      "tir_pct": 23.51,
+      "payback_anios": 4.29,
+      "indice_rentabilidad": 1.396,
+      "seleccionado": true,
+      "mc_prob_van_positivo": 0.9068
+    },
+    {
+      "proyecto": "Automatización de perforación y voladura",
+      "capex_total_usd": 3161999.96,
+      "ahorro_anual_usd": 780000.0,
+      "van_usd": -106125.95,
+      "tir_pct": 10.74,
+      "payback_anios": 5.27,
+      "indice_rentabilidad": 0.964,
+      "seleccionado": false,
+      "mc_prob_van_positivo": 0.447
+    },
+    {
+      "proyecto": "Ampliación de planta de relleno en pasta",
+      "capex_total_usd": 8023999.96,
+      "ahorro_anual_usd": 900000.0,
+      "van_usd": -3190907.84,
+      "tir_pct": 1.11,
+      "payback_anios": 10.72,
+      "indice_rentabilidad": 0.577,
+      "seleccionado": false,
+      "mc_prob_van_positivo": 0.0052
+    }
+  ]
+}

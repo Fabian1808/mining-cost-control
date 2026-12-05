@@ -1,0 +1,32 @@
+{
+  "periodo_ultimo": "2027-12",
+  "contratistas": 25,
+  "valorizado_total": 128270099.93,
+  "neto_total": 115321643.63,
+  "penalidades_total": 394509.09,
+  "retenciones_total": 12553947.21,
+  "provision_pendiente": 18671103.87,
+  "desvio_vs_ppto_pct": -0.0646,
+  "top3": [
+    {
+      "contratista": "Contratistas Chincha Logística S.A.C.",
+      "especialidad": "Perforación diamantina",
+      "monto_valorizado": 5713369.72,
+      "desvio_vs_ppto_pct": -0.04761308535614184
+    },
+    {
+      "contratista": "Contratistas Altiplano Import & Export S.A.C.",
+      "especialidad": "Voladura",
+      "monto_valorizado": 5584855.83,
+      "desvio_vs_ppto_pct": -0.07896496592599422
+    },
+    {
+      "contratista": "Contratistas Qori Ingeniería S.A.C.",
+      "especialidad": "Voladura",
+      "monto_valorizado": 5556963.49,
+      "desvio_vs_ppto_pct": -0.07541033469924863
+    }
+  ],
+  "ultimo_mes_valorizado": 2687965.56,
+  "ultimo_mes_penalidades": 4878.24
+}

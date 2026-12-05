@@ -1,0 +1,14 @@
+{
+  "filas_cubo": 71280,
+  "columnas_cubo": 49,
+  "periodo_min": "2023-01",
+  "periodo_max": "2027-12",
+  "monto_real_total": 400985699.64,
+  "monto_presupuesto_total": 431325430.58,
+  "ruta_duckdb": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\processed\\um_andina.duckdb",
+  "tablas_resumen": {
+    "cubo_resumen_mensual": 60,
+    "cubo_resumen_area": 600,
+    "cubo_resumen_categoria": 600
+  }
+}

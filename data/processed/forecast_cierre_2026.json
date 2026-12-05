@@ -1,0 +1,25 @@
+{
+  "anio": 2026,
+  "mes_cierre": 10,
+  "real_ytd": 92909372.71,
+  "cierre_proyectado": 112235973.2,
+  "banda_optimista": 111850215.37,
+  "banda_pesimista": 112621731.04,
+  "presupuesto_2026": 109866544.6,
+  "real_2025": 106959936.62,
+  "brecha_vs_presupuesto": 2369428.6,
+  "brecha_vs_presupuesto_pct": 0.0216,
+  "variacion_vs_2025_pct": 0.0493,
+  "mejores_metodos": {
+    "Combustibles": "driver_based",
+    "Contratistas": "driver_based",
+    "Depreciación": "driver_based",
+    "Energía": "driver_based",
+    "Mano de obra": "driver_based",
+    "Materiales": "driver_based",
+    "Otros": "driver_based",
+    "Repuestos": "driver_based",
+    "Seguros": "driver_based",
+    "Servicios": "presupuesto_restante"
+  }
+}

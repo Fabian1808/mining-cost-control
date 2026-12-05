@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "check": "Transferencias con origen y destino",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "Transferencias con monto positivo",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "Suplementos con destino",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "Reducciones con origen",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "Montos positivos",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "Estados válidos",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "Referencias únicas",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "Transferencias netas = 0",
+      "ok": true,
+      "detalle": "neto=0.00"
+    }
+  ],
+  "total_suplementos": 6579090.41,
+  "total_reducciones": 1814201.42,
+  "efecto_neto": 4764888.99
+}

@@ -1,0 +1,227 @@
+# =====================================================================
+# PROYECTO: Sistema de Control de Costos, Presupuestos y Forecast
+# UNIDAD MINERA FICTICIA ANDINA (UM-ANDINA)
+# ---------------------------------------------------------------------
+# Archivo central de parámetros. TODO es configurable desde aquí.
+# Datos 100% sintéticos y ficticios (seed=42 -> reproducibles).
+# =====================================================================
+
+semilla: 42
+
+unidad_minera:
+  nombre: "Unidad Minera Ficticia Andina"
+  sigla: "UM-ANDINA"
+  tipo: "Mina subterránea polimetálica (Au, Ag, Pb, Zn, Cu)"
+  metodo_explotacion: "Corte y relleno (C&R) + Sublevel stoping"
+  regimen_trabajo: "14x7"
+  capacidad_t_dia: 2000          # ~60,000 t/mes, ~730,000 t/año
+  ubicacion_ficticia: "Distrito de La Alumbrera Norte, Puno, Perú (ficticio)"
+
+periodos:
+  anio_inicio_historico: 2023     # histórico real cerrado: 2023-2025
+  anio_fin_historico: 2025
+  anio_en_curso: 2026
+  meses_real_anio_curso: 10       # Real ene-oct 2026; nov-dic = forecast
+  anios_presupuesto: [2024, 2025, 2026, 2027]
+  anio_en_formulacion: 2027       # presupuesto 2027 "en formulación"
+  fin_dim_fecha: "2027-12-31"     # dim_fecha cubre 2023-2027
+
+produccion:
+  t_dia_base: 2000
+  variacion_mensual_pct: 0.08      # ±8% mensual
+  crecimiento_anual_pct: 0.035      # trend suave de ley/producción
+  meses_parada_planta: [3, 9]      # mantenimiento mayor: mar y sep (caída de producción)
+  factor_parada_produccion: 0.55   # en mes de parada la producción cae a ~55%
+  factor_parada_costos_mayor: 1.45 # repuestos/mantenimiento suben en mes de parada
+  leyes_cabeza_promedio:           # leyes de cabeza promedio (variables por mes)
+    au_g_pt: 2.5
+    ag_g_pt: 120.0
+    pb_pct: 1.2
+    zn_pct: 2.8
+    cu_pct: 0.30
+  sigma_leyes_relativo: 0.12       # volatilidad mensual de leyes (~12% relativo)
+  recuperaciones:                  # rangos típicos de recuperación de planta
+    au: [0.85, 0.93]
+    ag: [0.80, 0.92]
+    pb: [0.88, 0.95]
+    zn: [0.85, 0.93]
+    cu: [0.90, 0.96]
+  densidad_roca_t_m3: 2.8          # para convertir t extraídas <-> m3 de vaciado
+  factor_relleno: 0.85             # % del vaciado que se rellena activamente
+
+metales:                          # precios base en US$ con volatilidad mensual
+  au: {precio_base: 2300, unidad: "USD/oz", volatilidad_mensual_pct: 0.04}
+  ag: {precio_base: 28,   unidad: "USD/oz", volatilidad_mensual_pct: 0.05}
+  pb: {precio_base: 2100, unidad: "USD/t",  volatilidad_mensual_pct: 0.05}
+  zn: {precio_base: 2700, unidad: "USD/t",  volatilidad_mensual_pct: 0.05}
+  cu: {precio_base: 9500, unidad: "USD/t",  volatilidad_mensual_pct: 0.05}
+
+fx:
+  pen_usd_base: 3.75
+  variacion_mensual_pct: 0.012      # variación leve del tipo de cambio
+
+inflacion:
+  anual_servicios_pct: 0.04         # 3-5% anual en servicios (planilla, seguros, servicios)
+  volatilidad_diesel_pct: 0.06       # precio del diésel con volatilidad mensual
+  volatilidad_acero_pct: 0.05
+
+dotaciones:                         # régimen 14x7: horas/mes por persona ~ 176
+  propia_total: 118                  # dotación propia (FTE equivalente)
+  contratista_eq: 95                 # dotación de contratistas (FTE equivalente)
+  horas_mes_propia: 176
+  horas_mes_contratista: 176
+  horas_extra_pct: 0.06              # 6% de horas extra promedio
+
+equipos:                             # flota móvil (número de unidades)
+  scoop_lhd: 9
+  jumbo_perforacion: 6
+  camión_minero: 12
+  locomotora: 8
+  compresora: 8
+  bomba: 10
+  perforadora_diamantina: 5
+  grua_montacables: 2
+  horquilla: 4
+  camión_agua: 3
+
+contratistas:
+  total: 25
+  especialidades:
+    - "Desarrollo"
+    - "Sostenimiento"
+    - "Perforación diamantina"
+    - "Transporte"
+    - "Servicios generales"
+    - "Voladura"
+    - "Relleno"
+  tipos_contrato: ["Precio unitario (PU)", "Suma alzada"]
+
+volumetria_objetivos:                # filas objetivo por tabla (mínimo total >= 400,000)
+  fact_real_diario: 300000
+  fact_presupuesto_mensual: 66000
+  fact_movimientos_presupuesto: 3000
+  fact_forecast_mensual: 40000
+  fact_produccion_mensual: 48
+  fact_produccion_diaria: 1400
+  fact_rrhh_hh: 8500
+  fact_equipos: 20000
+  fact_valorizacion_contratista: 5000
+  fact_proyectos_inversion: 550
+
+presupuesto:
+  versiones:                         # versiones por año presupuestal
+    2024: ["Aprobado"]
+    2025: ["Aprobado", "Revisado"]
+    2026: ["Aprobado", "Revisado"]
+    2027: ["Propuesta"]               # en formulación
+  eficiencia_presupuesto_base: 1.00    # el presupuesto nace de un plan ideal
+  # Totales anuales objetivo del dataset (US$) para calibrar el volumen de costos
+  objetivo_opex_usd_2024: 78_000_000
+  objetivo_capex_usd_2024: 22_000_000
+  # Escalamiento anual aplicado al presupuesto base 2024 (inflación + plan)
+  factor_anual_presupuesto:
+    2023: 0.98
+    2024: 1.00
+    2025: 1.045
+    2026: 1.092
+    2027: 1.141
+  # Factores de eficiencia real por categoría (real = ppto x eficiencia + ruido + eventos)
+  eficiencia_real_por_categoria:
+    "Mano de obra": 1.01
+    "Contratistas": 0.99
+    "Materiales": 1.03
+    "Combustibles": 1.00
+    "Energía": 1.02
+    "Repuestos": 1.01
+    "Servicios": 0.98
+    "Depreciación": 1.00
+    "Seguros": 1.00
+    "Otros": 1.00
+  umbral_semaforo:                    # semáforo de ejecución (en % desvío)
+    verde_max: 3.0
+    ambar_max: 8.0
+
+eventos_sembrados:                   # "historias" que el análisis debe encontrar
+  - nombre: "Alza del diésel (sobrecosto de combustibles)"
+    tipo: "sobrecosto_combustibles"
+    meses: ["2025-04", "2025-05", "2025-06"]     # un trimestre
+    multiplicador: 1.12                 # +12% en combustibles
+    impacto_estimado_usd: "decatenaria de US$ en el trimestre"
+  - nombre: "Mala calidad de roca en Nivel 750 (sostenimiento)"
+    tipo: "sobreconsumo_sostenimiento"
+    cc_filtro: "N-750"                  # centros de costo de ese nivel
+    meses: ["2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12"]
+    multiplicador: 1.20                  # +20% en shotcrete/pernos/malla
+  - nombre: "Renegociación de contrato de transporte"
+    tipo: "ahorro_transportista"
+    desde: "2025-07"                     # desde mediados de 2025
+    multiplicador: 0.92                   # -8% en transporte
+  - nombre: "Retraso y sobrecosto de proyecto CAPEX (ampliación de relleno en pasta)"
+    tipo: "sobrecosto_capex"
+    proyecto: "Ampliación de planta de relleno en pasta"
+    multiplicador: 1.15
+    retraso_meses: 4
+  - nombre: "Facturas tardías en cierre de mes (efecto provisiones)"
+    tipo: "facturas_tardias"
+    pct_desplazadas: 0.04                 # 4% de transacciones de los últimos días se mueven al mes siguiente
+  - nombre: "Outliers / errores de imputación intencionales"
+    tipo: "outliers"
+    cantidad: 20
+    multiplicador_rango: [4.0, 15.0]
+
+forecast_baseline:                   # forecast naive que genera la Fase 1 (la Fase 4 mejora esto)
+  metodos: ["run_rate_3m", "presupuesto_restante"]
+  anos_version: [2025, 2026]        # versiones de cierre solo de los años en curso/formulación
+
+valorizacion:
+  retencion_contratista_pct: 0.10   # retención habitual 10%
+  penalidad_multa_pct: 0.02          # penalidad moratoria ~2%
+  avance_esperado_mensual_pct: 0.083 # avance de contrato ~ 100%/12 meses
+
+evaluacion:
+  tasa_descuento: 0.12                # costo de capital / WACC anual
+  iteraciones_montecarlo: 5000
+  capex_disponible_usd: 15_000_000    # restricción de capital para priorizar
+  sensibilidad_tasa_pct: 0.03         # ±3 puntos porcentuales
+  sensibilidad_ahorro_pct: 0.20       # ±20 % en el ahorro esperado
+  sensibilidad_capex_pct: 0.15        # ±15 % en CAPEX
+  sensibilidad_precio_metal_pct: 0.15 # ±15 % en precio de metal (proxy de ingresos)
+
+proyectos_inversion:               # proyectos de mejora para evaluación económica (Fase 7)
+  - nombre: "Cambio de flota de acarreo a equipos de mayor capacidad"
+    tipo: "Desarrollo mina"
+    capex_inicial_usd: 4_200_000
+    ahorro_anual_usd: 1_450_000
+    vida_util_anios: 8
+    inicio: "2027-01"
+  - nombre: "Ampliación de planta de relleno en pasta"
+    tipo: "Relaves"
+    capex_inicial_usd: 6_800_000
+    ahorro_anual_usd: 900_000
+    vida_util_anios: 10
+    inicio: "2027-04"
+    retraso_meses: 4                  # el evento sembrado losobrecuesta +15%
+  - nombre: "Optimización energética (variadores en compresores y bombas)"
+    tipo: "Planta"
+    capex_inicial_usd: 1_900_000
+    ahorro_anual_usd: 620_000
+    vida_util_anios: 7
+    inicio: "2026-07"
+  - nombre: "Automatización de perforación y voladura"
+    tipo: "Desarrollo mina"
+    capex_inicial_usd: 3_100_000
+    ahorro_anual_usd: 780_000
+    vida_util_anios: 6
+    inicio: "2027-01"
+  - nombre: "Renegociación y optimización del contrato de transporte"
+    tipo: "Sostenibilidad"
+    capex_inicial_usd: 150_000
+    ahorro_anual_usd: 540_000
+    vida_util_anios: 3
+    inicio: "2026-01"
+
+supuestos_documentados:
+  - "Supuesto: la productividad laboral total (propia+contratista) se mantiene en ~1.5-2.5 t/HH, típico de mina subterránea intensiva en mano de obra."
+  - "Supuesto: el forecast baseline de Fase 1 usa solo 2 métodos naive; la Fase 4 implementa los 4 métodos del documento con backtesting."
+  - "Supuesto: los elementos de costo y centros de costo se generan desde plantillas en Python (nombres realistas); los PARÁMETROS (ratios, eventos, dotaciones) viven en este YAML."
+  - "Supuesto: Au equivalente (oz) = valor total de metales producidos / precio Au (oz)."

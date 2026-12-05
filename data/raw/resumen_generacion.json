@@ -1,0 +1,334 @@
+{
+  "unidad_minera": "Unidad Minera Ficticia Andina",
+  "semilla": 42,
+  "tablas": {
+    "dim_fecha": {
+      "filas": 1826,
+      "columnas": 13,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\dim_fecha.parquet",
+      "fecha_min": "2023-01-01 00:00:00",
+      "fecha_max": "2027-12-31 00:00:00"
+    },
+    "dim_centro_costo": {
+      "filas": 90,
+      "columnas": 7,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\dim_centro_costo.parquet"
+    },
+    "dim_elemento_costo": {
+      "filas": 150,
+      "columnas": 8,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\dim_elemento_costo.parquet"
+    },
+    "dim_wbs_proyecto": {
+      "filas": 45,
+      "columnas": 7,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\dim_wbs_proyecto.parquet"
+    },
+    "dim_contratista": {
+      "filas": 25,
+      "columnas": 8,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\dim_contratista.parquet"
+    },
+    "dim_proveedor": {
+      "filas": 300,
+      "columnas": 7,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\dim_proveedor.parquet"
+    },
+    "dim_material": {
+      "filas": 400,
+      "columnas": 8,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\dim_material.parquet"
+    },
+    "fact_real_diario": {
+      "filas": 289211,
+      "columnas": 27,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\fact_real_diario.parquet",
+      "fecha_min": "2023-01-01 00:00:00",
+      "fecha_max": "2026-10-31 00:00:00",
+      "total_monto_usd": 400985699.64
+    },
+    "fact_presupuesto_mensual": {
+      "filas": 85536,
+      "columnas": 19,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\fact_presupuesto_mensual.parquet",
+      "periodo_min": "2024-01",
+      "periodo_max": "2027-12",
+      "total_monto_presupuesto_inicial": 645025430.9,
+      "total_monto": 641500000.26
+    },
+    "fact_movimientos_presupuesto": {
+      "filas": 3000,
+      "columnas": 16,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\fact_movimientos_presupuesto.parquet",
+      "fecha_min": "2024-01-01 00:00:00",
+      "fecha_max": "2027-12-31 00:00:00",
+      "total_monto": 19444696.51
+    },
+    "fact_forecast_mensual": {
+      "filas": 39300,
+      "columnas": 12,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\fact_forecast_mensual.parquet"
+    },
+    "fact_produccion_mensual": {
+      "filas": 60,
+      "columnas": 33,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\fact_produccion_mensual.parquet",
+      "periodo_min": "2023-01",
+      "periodo_max": "2027-12",
+      "total_t_tratadas": 3639178.9
+    },
+    "fact_produccion_diaria": {
+      "filas": 1461,
+      "columnas": 10,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\fact_produccion_diaria.parquet",
+      "fecha_min": "2023-01-01 00:00:00",
+      "fecha_max": "2026-12-31 00:00:00"
+    },
+    "fact_rrhh_hh": {
+      "filas": 8400,
+      "columnas": 15,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\fact_rrhh_hh.parquet",
+      "periodo_min": "2023-01",
+      "periodo_max": "2027-12"
+    },
+    "fact_equipos": {
+      "filas": 22962,
+      "columnas": 18,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\fact_equipos.parquet",
+      "fecha_min": "2023-01-02 00:00:00",
+      "fecha_max": "2027-12-27 00:00:00"
+    },
+    "fact_valorizacion_contratista": {
+      "filas": 3600,
+      "columnas": 18,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\fact_valorizacion_contratista.parquet",
+      "periodo_min": "2024-01",
+      "periodo_max": "2027-12"
+    },
+    "fact_proyectos_inversion": {
+      "filas": 472,
+      "columnas": 13,
+      "ruta": "C:\\Users\\Fabian Urteaga\\Documents\\proyecto\\mining-cost-control\\data\\raw\\fact_proyectos_inversion.parquet",
+      "periodo_min": "2026-01",
+      "periodo_max": "2038-07"
+    }
+  },
+  "validacion": [
+    {
+      "check": "fact_real_diario.id_transaccion sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_real_diario.fecha sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_real_diario.id_cc sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_real_diario.id_elemento sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_real_diario.monto_usd sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_real_diario tiene filas",
+      "ok": true,
+      "detalle": "filas=289211"
+    },
+    {
+      "check": "fact_presupuesto_mensual.anio sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_presupuesto_mensual.mes sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_presupuesto_mensual.id_cc sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_presupuesto_mensual.id_elemento sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_presupuesto_mensual.monto_presupuesto_inicial sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_presupuesto_mensual.version sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_presupuesto_mensual tiene filas",
+      "ok": true,
+      "detalle": "filas=85536"
+    },
+    {
+      "check": "fact_produccion_mensual.periodo sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_produccion_mensual.t_tratadas sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_produccion_mensual.ley_au_g_pt sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_produccion_mensual.rec_au sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_produccion_mensual.au_eq_oz sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_produccion_mensual tiene filas",
+      "ok": true,
+      "detalle": "filas=60"
+    },
+    {
+      "check": "fact_movimientos_presupuesto.id_movimiento sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_movimientos_presupuesto.tipo sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_movimientos_presupuesto.monto sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_movimientos_presupuesto.estado sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_movimientos_presupuesto tiene filas",
+      "ok": true,
+      "detalle": "filas=3000"
+    },
+    {
+      "check": "fact_valorizacion_contratista.periodo sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_valorizacion_contratista.id_contratista sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_valorizacion_contratista.monto_bruto sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_valorizacion_contratista.monto_neto sin nulos críticos",
+      "ok": true,
+      "detalle": "nulos=0"
+    },
+    {
+      "check": "fact_valorizacion_contratista tiene filas",
+      "ok": true,
+      "detalle": "filas=3600"
+    },
+    {
+      "check": "real: montos positivos",
+      "ok": true,
+      "detalle": "min=1.19"
+    },
+    {
+      "check": "real: fechas en rango 2023-2027",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "real: sin transacciones duplicadas",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "real: PEN coherente con USD",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "producción: leyes Au en rango",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "producción: recuperaciones en [0,1]",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "producción: toneladas en rango",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "producción: Au-eq positivo",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "presupuesto: montos positivos",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "presupuesto: total razonable",
+      "ok": true,
+      "detalle": "total=645,025,431"
+    },
+    {
+      "check": "transferencias: tienen origen y destino",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "transferencias: no nulas",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "valorización: neto ≤ bruto + adicionales",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "check": "volumen total ≥ 400,000 filas",
+      "ok": true,
+      "detalle": "total=456,838"
+    }
+  ],
+  "total_filas": 456838
+}

@@ -1,0 +1,28 @@
+# =====================================================================
+# PROYECTO: Control de Costos, Presupuestos y Forecast — UM-ANDINA
+# Requisitos completos: pipeline, análisis, reportes, tests y notebook.
+# Instalar con: pip install -r requirements-dev.txt
+# =====================================================================
+-r requirements.txt
+
+# --- Fases 2-7 (modelo, presupuesto, forecast, evaluación económica) ---
+PyYAML>=6.0
+duckdb>=0.9
+statsmodels>=0.14
+scikit-learn>=1.3
+
+# --- Fase 9 (reportes Excel / PowerPoint) ---
+openpyxl>=3.1
+XlsxWriter>=3.1
+python-pptx>=0.6.23
+kaleido>=0.2.1
+
+# --- Calidad ---
+pytest>=7.4
+ruff>=0.4
+
+# --- Notebook EDA ---
+jupyterlab>=4.0
+nbformat>=5.9
+nbconvert>=7.0
+matplotlib>=3.8

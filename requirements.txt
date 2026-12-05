@@ -1,0 +1,10 @@
+# =====================================================================
+# PROYECTO: Control de Costos, Presupuestos y Forecast — UM-ANDINA
+# Requisitos mínimos para ejecutar el dashboard Streamlit.
+# Para el pipeline completo usa: pip install -r requirements-dev.txt
+# =====================================================================
+pandas>=2.2
+numpy>=1.26
+pyarrow>=14.0
+streamlit>=1.50
+plotly>=5.18
