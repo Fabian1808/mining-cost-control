@@ -1,7 +1,7 @@
 # Texto para LinkedIn y sección “Proyectos”
 
 > Todos los datos del proyecto son sintéticos. Antes de publicar, reemplaza
-> `[agregar enlace]` por la URL de la demo en Streamlit Cloud y la del repositorio
+> Añade la URL pública de Streamlit Cloud cuando esté desplegada. El repositorio ya está enlazado.
 > de GitHub. La guía está en [`guia_despliegue.md`](guia_despliegue.md).
 
 ---
@@ -31,8 +31,8 @@ Excel · PowerPoint · pytest.
 El proyecto incluye dashboard de 10 páginas, reportes para comité, diccionario de
 datos con equivalencias SAP y 10 preguntas de entrevista con respuestas.
 
-Demo: [agregar enlace]
-Repositorio: [agregar enlace]
+Demo: pendiente de despliegue en Streamlit Cloud (ejecutable localmente)
+Repositorio: https://github.com/Fabian1808/mining-cost-control
 
 #CostosMineros #Presupuestos #Forecast #BusinessIntelligence #Python
 
@@ -50,8 +50,8 @@ desviación, el cierre 2026 se proyecta +2.16 % y solo 3 de 5 proyectos crean va
 
 Python · DuckDB · Streamlit · Plotly · statsmodels · scikit-learn.
 
-Demo: [agregar enlace]
-Repositorio: [agregar enlace]
+Demo: pendiente de despliegue en Streamlit Cloud (ejecutable localmente)
+Repositorio: https://github.com/Fabian1808/mining-cost-control
 
 #CostosMineros #Presupuestos #Forecast #BusinessIntelligence #Python
 
@@ -78,7 +78,7 @@ de US$ 15 M.
 **Herramientas:** Python, pandas, numpy, DuckDB, statsmodels, scikit-learn, Streamlit,
 Plotly, XlsxWriter, python-pptx, pytest.
 
-**Demo:** [agregar enlace] · **Repositorio:** [agregar enlace]
+**Demo:** pendiente de despliegue en Streamlit Cloud · **Repositorio:** https://github.com/Fabian1808/mining-cost-control
 
 ---
 

@@ -11,14 +11,15 @@ La generación usa `numpy.random` con `seed=42`, por lo que los resultados son r
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.50%2B-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![Tests](https://img.shields.io/badge/tests-43%20passed-1e8449)](tests/)
+[![CI](https://github.com/Fabian1808/mining-cost-control/actions/workflows/ci.yml/badge.svg)](https://github.com/Fabian1808/mining-cost-control/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-**Demo en vivo:** [abrir dashboard](https://TU-APP.streamlit.app) ·
-**Código fuente:** [github.com/TU_USUARIO/mining-cost-control](https://github.com/TU_USUARIO/mining-cost-control)
+**Código fuente:** [github.com/Fabian1808/mining-cost-control](https://github.com/Fabian1808/mining-cost-control)
 
-> Reemplaza `TU-APP` y `TU_USUARIO` después del despliegue. La guía paso a paso está en
-> [`docs/guia_despliegue.md`](docs/guia_despliegue.md).
+**Demo pública:** pendiente de despliegue en Streamlit Community Cloud. Mientras tanto,
+puedes ejecutar el dashboard localmente en tres comandos (ver §6) o revisar las
+[capturas reales del tablero](docs/capturas/). La guía de despliegue paso a paso está en
+[`docs/guia_despliegue.md`](docs/guia_despliegue.md).
 
 ---
 
@@ -181,7 +182,7 @@ mining-cost-control/
 ### Instalación
 
 ```bash
-git clone https://github.com/TU_USUARIO/mining-cost-control.git
+git clone https://github.com/Fabian1808/mining-cost-control.git
 cd mining-cost-control
 python -m venv .venv
 # Windows
@@ -242,11 +243,10 @@ categoría y naturaleza; los filtros se comparten entre páginas.
 El repositorio incluye los datos sintéticos en Parquet (~34 MB) para que la demo
 funcione sin ejecutar el pipeline. Para publicarla gratis:
 
-1. Sube el proyecto a un repositorio **público** de GitHub (ver comandos abajo).
-2. Entra a [share.streamlit.io](https://share.streamlit.io) y autoriza tu cuenta de GitHub.
-3. **New app** → repositorio → branch `main` → main file path **`app/Home.py`** → **Deploy**.
-4. Copia la URL pública (`https://<usuario>-<repo>-....streamlit.app`) y reemplaza
-   los placeholders `TU-APP` y `TU_USUARIO` de este README.
+1. Entra a [share.streamlit.io](https://share.streamlit.io) y autoriza tu cuenta de GitHub.
+2. **New app** → repositorio `Fabian1808/mining-cost-control` → branch `main` → main file path **`app/Home.py`** → **Deploy**.
+3. Copia la URL pública (`https://<usuario>-<repo>-....streamlit.app`) y añádela a la
+   sección de demo de este README.
 
 La guía detallada, con solución de problemas y checklist para LinkedIn, está en
 [`docs/guia_despliegue.md`](docs/guia_despliegue.md).

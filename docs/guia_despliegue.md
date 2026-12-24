@@ -12,8 +12,8 @@ Community Cloud**, que se conecta directamente a un repositorio de GitHub.
 
 Verifica que estás en la raíz del proyecto:
 
-```powershell
-cd "C:\Users\Fabian Urteaga\Documents\proyecto\mining-cost-control"
+```bash
+cd ~/Documentos/projects/mining-cost-control
 Get-ChildItem
 ```
 
@@ -44,18 +44,18 @@ Los CSV de muestra se excluyen para no duplicar información.
 4. **No** marques “Add a README”, “Add .gitignore” ni “Choose a license”: el
    proyecto ya los incluye. Así evitas conflictos en el primer push.
 5. Crea el repositorio y copia la URL, por ejemplo:
-   `https://github.com/TU_USUARIO/mining-cost-control.git`.
+   `https://github.com/Fabian1808/mining-cost-control.git`.
 
-### Subir el proyecto desde PowerShell
+### Subir el proyecto (si aún no está en GitHub)
 
-```powershell
-cd "C:\Users\Fabian Urteaga\Documents\proyecto\mining-cost-control"
+```bash
+cd ~/Documentos/projects/mining-cost-control
 
 git init
 git add .
 git commit -m "feat: sistema de control de costos, presupuestos y forecast UM-ANDINA"
 git branch -M main
-git remote add origin https://github.com/TU_USUARIO/mining-cost-control.git
+git remote add origin https://github.com/Fabian1808/mining-cost-control.git
 git push -u origin main
 ```
 
@@ -63,7 +63,7 @@ Si GitHub te pide autenticación, usa el navegador (Git Credential Manager) o un
 Personal Access Token como contraseña. Si el remoto ya existe:
 
 ```powershell
-git remote set-url origin https://github.com/TU_USUARIO/mining-cost-control.git
+git remote set-url origin https://github.com/Fabian1808/mining-cost-control.git
 git push -u origin main
 ```
 
@@ -94,7 +94,7 @@ Debe listar decenas de archivos `.parquet`, `.json` y `.duckdb`.
 
 | Campo | Valor |
 |---|---|
-| Repository | `TU_USUARIO/mining-cost-control` |
+| Repository | `Fabian1808/mining-cost-control` |
 | Branch | `main` |
 | Main file path | `app/Home.py` |
 | App URL (opcional) | `mining-cost-control` |
@@ -105,7 +105,7 @@ Debe listar decenas de archivos `.parquet`, `.json` y `.duckdb`.
 8. Cuando termine, copia la URL pública. Tendrá una forma similar a:
 
 ```text
-https://tu-usuario-mining-cost-control.streamlit.app
+https://mining-cost-control.streamlit.app
 ```
 
 La primera carga puede tardar. Si la app queda inactiva, Streamlit la “duerme”;
@@ -115,16 +115,16 @@ al entrar de nuevo se reactiva en unos segundos.
 
 ## 4. Actualizar los enlaces del proyecto
 
-Reemplaza los placeholders en estos archivos:
+Cuando Streamlit Cloud te entregue la URL pública, añádela a estos archivos:
 
-- `README.md`: `TU-APP` y `TU_USUARIO`.
-- `docs/linkedin.md`: `[agregar enlace]` por la demo y el repositorio.
+- `README.md`: sección de demo pública.
+- `docs/linkedin.md`: enlace de la demo.
 
 Ejemplo de encabezado del README:
 
 ```markdown
-**Demo en vivo:** [abrir dashboard](https://tu-usuario-mining-cost-control.streamlit.app) ·
-**Código fuente:** [github.com/tu-usuario/mining-cost-control](https://github.com/tu-usuario/mining-cost-control)
+**Demo en vivo:** [abrir dashboard](https://mining-cost-control.streamlit.app) ·
+**Código fuente:** [github.com/Fabian1808/mining-cost-control](https://github.com/Fabian1808/mining-cost-control)
 ```
 
 Luego publica los cambios:
@@ -164,7 +164,7 @@ Recomendaciones adicionales:
 
 Usa el texto de [`docs/linkedin.md`](linkedin.md). Antes de publicar:
 
-1. Reemplaza los enlaces `[agregar enlace]` por la demo y el repositorio.
+1. Confirma que los enlaces de la demo y del repositorio estén actualizados.
 2. Adjunta 2–3 capturas: Resumen Ejecutivo, Forecast y Evaluación de Proyectos.
 3. Menciona explícitamente que los datos son **100 % sintéticos**.
 4. Deja el enlace al repositorio también en el primer comentario.
@@ -174,8 +174,8 @@ Usa el texto de [`docs/linkedin.md`](linkedin.md). Antes de publicar:
 Texto sugerido para el primer comentario:
 
 ```text
-Demo interactiva: https://tu-usuario-mining-cost-control.streamlit.app
-Código y documentación: https://github.com/tu-usuario/mining-cost-control
+Demo interactiva: https://mining-cost-control.streamlit.app
+Código y documentación: https://github.com/Fabian1808/mining-cost-control
 
 Todo el dataset es sintético y reproducible con seed=42. El proyecto incluye
 pipeline completo, cubo dimensional, forecast con backtesting, evaluación de
@@ -218,7 +218,7 @@ Para este portafolio, Streamlit Community Cloud es la opción más simple y grat
 - [ ] Repo público en GitHub con README, licencia y CI en verde.
 - [ ] `data/` con los Parquet versionados.
 - [ ] App desplegada en Streamlit Cloud y probada en incógnito.
-- [ ] URL de demo y repo reemplazadas en README y LinkedIn.
+- [ ] URL de demo añadida en README y LinkedIn (repo ya enlazado).
 - [ ] Capturas visibles en el README de GitHub.
 - [ ] About del repo con descripción, website y topics.
 - [ ] Post de LinkedIn con 2–3 imágenes, enlaces y aviso de datos sintéticos.
