@@ -8,3 +8,4 @@ numpy>=1.26
 pyarrow>=14.0
 streamlit>=1.50
 plotly>=5.18
+XlsxWriter>=3.1
