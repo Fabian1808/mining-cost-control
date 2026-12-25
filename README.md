@@ -16,8 +16,9 @@ La generación usa `numpy.random` con `seed=42`, por lo que los resultados son r
 
 **Código fuente:** [github.com/Fabian1808/mining-cost-control](https://github.com/Fabian1808/mining-cost-control)
 
-**Demo pública:** pendiente de despliegue en Streamlit Community Cloud. Mientras tanto,
-puedes ejecutar el dashboard localmente en tres comandos (ver §6) o revisar las
+**Demo pública:** [abrir dashboard en Streamlit](https://mining-cost-control-cpvrkxwkx7hgxtdbi5eir2.streamlit.app/)
+
+También puedes ejecutar el dashboard localmente en tres comandos (ver §6) o revisar las
 [capturas reales del tablero](docs/capturas/). La guía de despliegue paso a paso está en
 [`docs/guia_despliegue.md`](docs/guia_despliegue.md).
 
@@ -240,13 +241,14 @@ categoría y naturaleza; los filtros se comparten entre páginas.
 
 ### Publicar la demo online
 
-El repositorio incluye los datos sintéticos en Parquet (~34 MB) para que la demo
-funcione sin ejecutar el pipeline. Para publicarla gratis:
+La demo está publicada en Streamlit Community Cloud:
+<https://mining-cost-control-cpvrkxwkx7hgxtdbi5eir2.streamlit.app/>. El repositorio
+incluye los datos sintéticos en Parquet (~34 MB) para que funcione sin ejecutar el
+pipeline. Para republicarla o clonar el despliegue:
 
 1. Entra a [share.streamlit.io](https://share.streamlit.io) y autoriza tu cuenta de GitHub.
 2. **New app** → repositorio `Fabian1808/mining-cost-control` → branch `main` → main file path **`app/Home.py`** → **Deploy**.
-3. Copia la URL pública (`https://<usuario>-<repo>-....streamlit.app`) y añádela a la
-   sección de demo de este README.
+3. Copia la URL pública y actualiza los enlaces de este README y de `docs/linkedin.md`.
 
 La guía detallada, con solución de problemas y checklist para LinkedIn, está en
 [`docs/guia_despliegue.md`](docs/guia_despliegue.md).

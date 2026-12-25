@@ -31,7 +31,7 @@ Excel · PowerPoint · pytest.
 El proyecto incluye dashboard de 10 páginas, reportes para comité, diccionario de
 datos con equivalencias SAP y 10 preguntas de entrevista con respuestas.
 
-Demo: pendiente de despliegue en Streamlit Cloud (ejecutable localmente)
+Demo: https://mining-cost-control-cpvrkxwkx7hgxtdbi5eir2.streamlit.app/
 Repositorio: https://github.com/Fabian1808/mining-cost-control
 
 #CostosMineros #Presupuestos #Forecast #BusinessIntelligence #Python
@@ -50,7 +50,7 @@ desviación, el cierre 2026 se proyecta +2.16 % y solo 3 de 5 proyectos crean va
 
 Python · DuckDB · Streamlit · Plotly · statsmodels · scikit-learn.
 
-Demo: pendiente de despliegue en Streamlit Cloud (ejecutable localmente)
+Demo: https://mining-cost-control-cpvrkxwkx7hgxtdbi5eir2.streamlit.app/
 Repositorio: https://github.com/Fabian1808/mining-cost-control
 
 #CostosMineros #Presupuestos #Forecast #BusinessIntelligence #Python
@@ -78,7 +78,7 @@ de US$ 15 M.
 **Herramientas:** Python, pandas, numpy, DuckDB, statsmodels, scikit-learn, Streamlit,
 Plotly, XlsxWriter, python-pptx, pytest.
 
-**Demo:** pendiente de despliegue en Streamlit Cloud · **Repositorio:** https://github.com/Fabian1808/mining-cost-control
+**Demo:** https://mining-cost-control-cpvrkxwkx7hgxtdbi5eir2.streamlit.app/ · **Repositorio:** https://github.com/Fabian1808/mining-cost-control
 
 ---
 

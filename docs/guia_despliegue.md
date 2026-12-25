@@ -102,10 +102,10 @@ Debe listar decenas de archivos `.parquet`, `.json` y `.duckdb`.
 6. En **Advanced settings** selecciona **Python 3.12** (también está fijado en
    `runtime.txt`). No necesitas secrets ni variables de entorno.
 7. Pulsa **Deploy** y espera 2–5 minutos mientras instala `requirements.txt`.
-8. Cuando termine, copia la URL pública. Tendrá una forma similar a:
+8. Cuando termine, copia la URL pública. La URL actual de este proyecto es:
 
 ```text
-https://mining-cost-control.streamlit.app
+https://mining-cost-control-cpvrkxwkx7hgxtdbi5eir2.streamlit.app/
 ```
 
 La primera carga puede tardar. Si la app queda inactiva, Streamlit la “duerme”;
@@ -123,7 +123,7 @@ Cuando Streamlit Cloud te entregue la URL pública, añádela a estos archivos:
 Ejemplo de encabezado del README:
 
 ```markdown
-**Demo en vivo:** [abrir dashboard](https://mining-cost-control.streamlit.app) ·
+**Demo en vivo:** [abrir dashboard](https://mining-cost-control-cpvrkxwkx7hgxtdbi5eir2.streamlit.app/) ·
 **Código fuente:** [github.com/Fabian1808/mining-cost-control](https://github.com/Fabian1808/mining-cost-control)
 ```
 
@@ -174,7 +174,7 @@ Usa el texto de [`docs/linkedin.md`](linkedin.md). Antes de publicar:
 Texto sugerido para el primer comentario:
 
 ```text
-Demo interactiva: https://mining-cost-control.streamlit.app
+Demo interactiva: https://mining-cost-control-cpvrkxwkx7hgxtdbi5eir2.streamlit.app/
 Código y documentación: https://github.com/Fabian1808/mining-cost-control
 
 Todo el dataset es sintético y reproducible con seed=42. El proyecto incluye
