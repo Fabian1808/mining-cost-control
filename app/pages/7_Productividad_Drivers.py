@@ -5,6 +5,7 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
@@ -89,7 +90,12 @@ opciones = {
 etiqueta = st.selectbox("Selecciona el driver", list(opciones.keys()))
 col = opciones[etiqueta]
 if col in scatter.columns:
-    fig4 = px.scatter(scatter, x=col, y="costo", trendline="ols", trendline_color_override=comun.COLORES["desfavorable"], labels={col: etiqueta, "costo": "Costo mensual US$"}, hover_data=["periodo"])
+    fig4 = px.scatter(scatter, x=col, y="costo", labels={col: etiqueta, "costo": "Costo mensual US$"}, hover_data=["periodo"])
+    datos_ajuste = scatter[[col, "costo"]].dropna()
+    if len(datos_ajuste) >= 2 and datos_ajuste[col].nunique() > 1:
+        pendiente, intercepto = np.polyfit(datos_ajuste[col], datos_ajuste["costo"], 1)
+        x_ordenado = np.sort(datos_ajuste[col].unique())
+        fig4.add_trace(go.Scatter(x=x_ordenado, y=intercepto + pendiente * x_ordenado, mode="lines", name="Tendencia OLS", line={"color": comun.COLORES["desfavorable"]}))
     comun.layout(fig4, 420)
     st.plotly_chart(fig4, width="stretch")
 comun.descargar_excel(drivers, "drivers_costos")
